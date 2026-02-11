@@ -8,9 +8,10 @@ While tooltips are displayed on all settings, some are a little unclear to non-t
     - [Nametag](#nametag)
     - [Icons](#icons)
     - [Network](#network)
+- [Custom Fonts](#custom-fonts)
 - [Plugins](#plugins)
 
-# Before You Begin
+## Before You Begin
 The *data folder* refers to the folder where user data such as plugins, configurations, logs, and other non-essential data is stored. You can find this folder two different ways:
 - Open Gorilla Tag, open the UI (right shift), go to the *About* tab, and click "Data Folder"
 - Go to the folder where you have Gorilla Tag installed, then open the `BingusNametags++` folder.
@@ -29,7 +30,9 @@ All of your settings are separated into different tabs (because there are a lot 
 
 ## Config Options
 > [!NOTE]
-> Settings are formatted as `[TAB] > [SETTING NAME]`.
+> Settings are formatted as `[TAB] > [SETTING NAME]`. To find any setting, see below:
+> - **UI**: Click the tab with the same name and look for the label with the config option name.
+> - **Config File (config.cfg)**: Find the header of the same name (formatted as `[TabName]`) and look for the config value.
 
 ### Nametag
 - `Nametag > Nametags`: Whether nametags are shown globally. You can also disable this with ComputerInterface or GorillaInfoWatch by disabling the `BingusNametags++` plugin.
@@ -49,4 +52,11 @@ All of your settings are separated into different tabs (because there are a lot 
 - `Network > View Other Nametag Styles`: Apply custom styles of other BingusNametags++ users who have "Custom Nametags" enabled.
 
 ## Custom Fonts
-You can also use your own font instead of the provided font ([JetBrains Mono](https://www.jetbrains.com/lp/mono/)) by adding a `.ttf` or `.otf` file into the data folder. If you are already running your game, press Refresh to automatically reload config (including fonts)
+You can also use your own font instead of the provided font ([JetBrains Mono](https://www.jetbrains.com/lp/mono/)) by adding a `.ttf` or `.otf` file into the data folder. If you are already running your game, press Refresh to automatically reload config (including fonts).
+
+## Plugins
+BingusNametags++ allows other mods to add information to their own nametags. If you are looking to create one, see [Creating Custom Plugins](https://github.com/sirkingbinx/BingusNametagsPlusPlus/wiki/Creating-Custom-Plugins).
+
+If a regular mod boasts custom nametag support, you should see the file extension to know where to place it.
+- `.nametag`: This is a mod that only implements custom nametags. It is not designed to be loaded by BepInEx, so place it in the `nametags` folder in your data folder (which can also be opened by pressing UI > Plugins > Open Nametags Folder).
+- `.dll`: Most likely, this is a regular mod. Install it in your `BepInEx\plugins`. In the cases that it is not actually a BepInEx mod, follow the steps for the `.nametag` extension.
