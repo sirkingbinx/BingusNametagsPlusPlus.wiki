@@ -1,1 +1,1 @@
-testing page
+This wiki is where all the documentation of BingusNametags++ lives. You can use the Sidebar to find what you're looking for.
