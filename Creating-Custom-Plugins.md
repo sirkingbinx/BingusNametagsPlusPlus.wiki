@@ -4,10 +4,10 @@
 ## How BingusNametags++ Loads Plugins
 BingusNametags++ loads plugins from three different places, in this order:
 - BingusNametags++ itself: For the Default and Advanced nametags.
-- BepInEx assemblies: BingusNametags++ will scan through assemblies loaded by BepInEx for nametags implemented for other mods.
+- AppDomain: The entire game, so any assembly loaded by any mod loader can contain nametags.
 - `nametags` folder: This is where `.nametag` files are stored, which are independent nametags rather than regular mods.
 
-It will scan for any class that implements the `IBaseNametag` interface with the `BingusNametagsPlugin` attribute, so even if you have the correct attributes and code, it will not run without the interface and attribute applied.
+It will scan for any class that implements the `IBaseNametag` interface with the `BingusNametagsPlugin`. **It will not run without the interface and attribut set up correctly.**
 
 The structure of a plugin generally looks like this, although it may be different based on your needs:
 ```cs
