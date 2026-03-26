@@ -58,5 +58,5 @@ You can also use your own font instead of the provided font ([JetBrains Mono](ht
 BingusNametags++ allows other mods to add information to their own nametags. If you are looking to create one, see [Creating Custom Plugins](https://github.com/sirkingbinx/BingusNametagsPlusPlus/wiki/Creating-Custom-Plugins).
 
 If a regular mod boasts custom nametag support, you should see the file extension to know where to place it.
-- `.nametag`: This is a mod that only implements custom nametags. It is not designed to be loaded by BepInEx, so place it in the `nametags` folder in your data folder (which can also be opened by pressing UI > Plugins > Open Nametags Folder).
-- `.dll`: Most likely, this is a regular mod. Install it in your `BepInEx\plugins`. In the cases that it is not actually a BepInEx mod, follow the steps for the `.nametag` extension.
+- `.nametag`: This is a mod that only implements custom nametags. It is manually loaded into the game by BingusNametags++, so place it in the `nametags` folder in your data folder (which can also be opened by pressing UI > Plugins > Open Nametags Folder).
+- `.dll`: Most likely, this is a regular mod. Install it in your mods folder. In the cases that you're sure it's not a mod, follow the steps for the `.nametag` extension.
