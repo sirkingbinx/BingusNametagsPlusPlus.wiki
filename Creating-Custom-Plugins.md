@@ -2,9 +2,8 @@
 > This guide is for technical users who have knowledge of how to work with the C# programming language. If you need help with creating plugins for BingusNametags++, please see [the Discord server](https://discord.gg/SYCpaKjyU6).
 
 ## How BingusNametags++ Loads Plugins
-BingusNametags++ loads plugins from three different places, in this order:
+BingusNametags++ loads plugins from two different places, in this order:
 - BingusNametags++ itself: For the Default and Advanced nametags.
-- AppDomain: The entire game, so any assembly loaded by any mod loader can contain nametags.
 - `nametags` folder: This is where `.nametag` files are stored, which are independent nametags rather than regular mods.
 
 It will scan for any class that implements the `IBaseNametag` interface with the `BingusNametagsPlugin`. **It will not run without the interface and attribut set up correctly.**
