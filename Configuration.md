@@ -50,6 +50,7 @@ All of your settings are separated into different tabs (because there are a lot 
 ### Network
 - `Network > Custom Nametags`: Customize how your nametag looks for other BingusNametags++ users, including color and font style. This is networked with properties which may expose BingusNametags++ to mod checkers (such as BDILI and other "checkers")
 - `Network > View Other Nametag Styles`: Apply custom styles of other BingusNametags++ users who have "Custom Nametags" enabled.
+- `Network > Auto-Update Mode`: Changes how the Auto Updater checks and applys updates. You can set it to `Full` to have the mod automatically update and install at startup, `Prompt` to ask you before updating, and `Off` to disable the system.
 
 ## Custom Fonts
 You can also use your own font instead of the provided font ([JetBrains Mono](https://www.jetbrains.com/lp/mono/)) by adding a `.ttf` or `.otf` file into the data folder. If you are already running your game, press Refresh to automatically reload config (including fonts).
